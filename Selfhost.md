@@ -21,3 +21,6 @@ From here on, we'll assume you have all required resources listed below.
 
 ### Optional
 - Suggestion files (to enable search-predictions)
+
+# Compile
+To compile Jotoba, you need the latest version of rust installed. You can use [rustup.rs](https://rustup.rs/).
