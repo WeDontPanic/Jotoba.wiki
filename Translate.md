@@ -1,0 +1,1 @@
+This wiki describes how to add translations to the Jotoba UI (not words or other resources)
