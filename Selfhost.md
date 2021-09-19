@@ -1,5 +1,5 @@
 # Intro
-This documentation describes the setup process for Jotoba on **Debian** servers, if you're using something else, you're on your own. If you have less than 4GB of RAM available, you should install enough SWAP space in order to get this to work.
+This documentation describes the setup process for Jotoba on **Debian** servers, if you're using something else, you're on your own. If you have less than 4GB of RAM available, you should install enough SWAP space in order to get this to work (at least 4-8GB of swap is still recommended).
 
 ## How it works
 _(Optional read)_<br>
