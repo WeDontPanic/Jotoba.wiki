@@ -9,7 +9,7 @@ This documentation describes the setup process for Jotoba on **Debian** servers,
 
 # Resources
 You can build most of the required resources with [joto-tool](https://github.com/WeDontPanic/joto_tool) or download them from [here](https://github.com/WeDontPanic/Jotoba-resources).<br>
-From here on, its expected that you have built them.
+From here on, we'll assume you have all required resources listed below.
 
 ### Required
 - storage_data (main resources)
