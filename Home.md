@@ -1,1 +1,1 @@
-Welcome to the Jotoba wiki!
+Welcome to the Jotoba wiki! Jotoba is free and open source software. Despite the efforts put into its development, we decided to open source it for lots reasons: Privacy, user contributions and love for open source software. Here you can find further information, documentations and tutorials about the Jotoba server.
