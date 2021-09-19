@@ -8,13 +8,16 @@ This documentation describes the setup process for Jotoba on **Debian** servers,
 - (git)
 
 # Resources
-You can build most of the required resources with [joto-tool](https://github.com/WeDontPanic/joto_tool). From here on, its expected that you have built them.
+You can build most of the required resources with [joto-tool](https://github.com/WeDontPanic/joto_tool) or download them from [here](https://github.com/WeDontPanic/Jotoba-resources).<br>
+From here on, its expected that you have built them.
 
 ### Required
 - storage_data (main resources)
 - indexes
 - html/assets
 - unidic-mecab
+- radical map
+- sentences.bin
 
 ### Optional
 - Suggestion files (to enable search-predictions)
