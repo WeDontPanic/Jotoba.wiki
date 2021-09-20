@@ -12,7 +12,15 @@ Jotoba stores everything in memory. Yes everything. If there is not enough RAM, 
 - build-essential
 - pkg-config
 - libssl-dev
+- libleptonica-dev 
+- libtesseract-dev 
+- clang
+- tesseract-ocr-jpn
 - (git)
+
+```shel
+sudo apt install build-essential pkg-config libssl-dev libleptonica-dev libtesseract-dev clang tesseract-ocr-jpn
+```
 
 # Resources
 You can build most of the required resources with [joto-tool](https://github.com/WeDontPanic/joto_tool) or download them from [here](https://github.com/WeDontPanic/Jotoba-resources).<br>
