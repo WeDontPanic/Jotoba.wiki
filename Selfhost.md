@@ -18,7 +18,7 @@ Jotoba stores everything in memory. Yes everything. If there is not enough RAM, 
 - tesseract-ocr-jpn
 - (git)
 
-```shel
+```shell
 sudo apt install build-essential pkg-config libssl-dev libleptonica-dev libtesseract-dev clang tesseract-ocr-jpn
 ```
 
