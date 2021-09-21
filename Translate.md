@@ -1,5 +1,4 @@
 # Intro
-***
 Translations for Jotoba are based on the files found in _lib/locales_. Here you can find two different file types:<br>
 **.po** and **.mo**<br>
 <br>
@@ -7,7 +6,6 @@ Translations for Jotoba are based on the files found in _lib/locales_. Here you 
 **.mo** will be generated based on the **.po** files.
 
 # Adding a new language file
-***
 To add a new language, copy the **en.po** file and rename it to the 2-letter code of your target language. This may look like this:<br>
 * en - English
 * de - German
