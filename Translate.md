@@ -23,7 +23,7 @@ For every String, the file contains the following structure:<br>
 **msgid**<br>
 **msgstr**<br>
 <br>
-In some cases there are plural forms needed. In these cases there lines:<br>
+In some cases there are plural forms needed. In these cases there are some additional lines:<br>
 **msgctxt**<br>
 **msgid**<br>
 **msgid_plural**<br>
