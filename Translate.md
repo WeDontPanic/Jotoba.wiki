@@ -18,7 +18,6 @@ To add a new language, copy the **en.po** file and rename it to the 2-letter cod
 * sl - Slovenian
 
 # Continuing an existing language file
-***
 For every String, the file contains the following structure:<br>
 **msgctxt**<br>
 **msgid**<br>
