@@ -29,7 +29,7 @@ For a guide to translate Jotoba itself refer to the [translation page](https://g
 ├── lib
 │   ├── api            // Jotobas API logic
 │   ├── config         // Config file logic
-│   ├── error          // Various error
+│   ├── error          // Various errors
 │   ├── frontend       // Frontend templates and actix endpoint routing 
 │   ├── japanese       // Japanese related functions and algorithms
 │   ├── localization   // Translation logic
