@@ -14,7 +14,7 @@ You can refer to the corresponding [data source origins](https://jotoba.de/about
 For a guide to translate Jotoba itself refer to the [translation page](https://github.com/WeDontPanic/Jotoba/wiki/Translate). This page covers **only code contributions**.
 
 ## Requirements
-- Each new function requires proper documentation and a covering unit test
+- Each new function requires proper documentation and a covering unit test (rust only)
 - Bigger changes in existing codebase have to be justified
 - Typos or other contributor-status only intending PRs are not being merged but cherry picked
 - The changes general intention has to be described
