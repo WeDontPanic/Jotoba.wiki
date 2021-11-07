@@ -48,7 +48,7 @@ There are a few important folders which have to exist in contain all necessary f
 - /suggestions (optional)
 
 In /resources you place following files (the names have to be exactly as written here): `radical_map`, `sentences.bin`, `storage_data` <br>
-In /indexes you place **all** (23) index files <br>
+In /indexes you place **all** (35) index and .tree files <br>
 In /suggestions you can place all suggestion resource files. If you don't do this, suggestions simply won't be shown
 
 Afterwards you have to compile [unidic-mecab](https://directory.fsf.org/wiki/Unidic-mecab). After that place it in the project root as well.
