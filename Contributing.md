@@ -7,6 +7,7 @@ Following types are **not** accepted as contributions:
 - Words/Glosses
 - Names
 - Kanji
+- Low effort PRs (typo fix, untested code)
 - ..
 
 You can refer to the corresponding [data source origins](https://jotoba.de/about) if you want to add own words/sentences/... most of them accept contributions. Jotoba updates its data sources frequently, so your words will be added to Jotoba too.
@@ -18,6 +19,7 @@ For a guide to translate Jotoba itself refer to the [translation page](https://g
 - Bigger changes in existing codebase have to be justified
 - Typos or other contributor-status only intending PRs are not being merged but cherry picked
 - The changes general intention has to be described
+- Website has been tested
 
 ## Code structure
 ```
