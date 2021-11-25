@@ -40,6 +40,6 @@ If there are plural forms needed, you will find that msgstr exists twice:<br>
 
 # Creating .mo files
 After you are done translating, you need to make sure the .po files get converted to .mo files.<br>
-To do so you need to use the tool _msgfmt_ from [gettext](https://github.com/dd32/gettext).<br>
+To do so you need to use the tool _msgfmt_ from [gettext](https://www.gnu.org/software/gettext/).<br>
 Refer to their page and tutorial if you are unsure how it is done.<br><br>
 _If you can't get it to work and still want to contribute, we can also help with this step._
