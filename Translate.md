@@ -43,3 +43,11 @@ After you are done translating, you need to make sure the .po files get converte
 To do so you need to use the tool _msgfmt_ from [gettext](https://www.gnu.org/software/gettext/).<br>
 Refer to their page and tutorial if you are unsure how it is done.<br><br>
 _If you can't get it to work and still want to contribute, we can also help with this step._
+
+# Enabling translations in the frontend
+In `lib\frontend\templates\subtemplates\settings.rs.html` you will find a div with the id `page-lang-select`.<br>
+Here you need to find the language you want to translate and do the following changes:<br>
+1. replace `choices__item--disabled` with `choices__item--selectable`<br>
+2. move your language above every non-translated language<br>
+<br>
+The order of selectable languages should be the same as seen inside the div `search-lang-select`.
