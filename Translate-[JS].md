@@ -5,7 +5,7 @@ In this file you will find a JSON that matches keywords with the translation of 
 
 
 # Adding a new language
-Adding a new language varies a bit from the [[Page]](https://github.com/WeDontPanic/Jotoba/wiki/Translate-%5BPage%5D/_edit)'s approach.<br>
+Adding a new language varies a bit from the [[Page]](https://github.com/WeDontPanic/Jotoba/wiki/Translate-%5BPage%5D/)'s approach.<br>
 You need to add a new entry to the JSON using the language code **like they are in the cookies**. To make it simpler, here is a list of all possibilities:<br>
 * en-US - English
 * de-DE - German
