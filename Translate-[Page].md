@@ -3,7 +3,8 @@ Translations for Jotoba are based on the files found in the _/locales_ directory
 **.po** and **.mo**<br>
 <br>
 **.po** contains the translations in a human-readable structure and is the file that needs to be created / edited.<br>
-**.mo** will be generated based on the **.po** files.
+**.mo** will be generated based on the **.po** files.<br><br>
+Make sure to also have a look at how to translate [[JS-generated texts]](https://github.com/WeDontPanic/Jotoba/wiki/Translate-%5BJS%5D)
 
 # Adding a new language file
 To add a new language, copy the **en.po** file and rename it to the 2-letter code of your target language. This may look like this:<br>
@@ -41,7 +42,9 @@ If there are plural forms needed, you will find that msgstr exists twice:<br>
 # Creating .mo files
 After you are done translating, you need to make sure the .po files get converted to .mo files.<br>
 To do so you need to use the tool _msgfmt_ from [gettext](https://www.gnu.org/software/gettext/).<br>
-Refer to their page and tutorial if you are unsure how it is done.<br><br>
+Refer to their page and tutorial if you are unsure how it is done. Once installed, it is as simple as:<br>
+`msgfmt [input] -o [output]`
+<br><br>
 _If you can't get it to work and still want to contribute, we can also help with this step._
 
 # Enabling translations in the frontend
